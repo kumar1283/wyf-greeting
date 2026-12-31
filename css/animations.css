@@ -1,0 +1,8 @@
+/* Keyframes and reduced-motion settings */
+@keyframes rise{from{opacity:0;transform:perspective(800px) translateY(40px) rotateX(-35deg);filter:blur(6px)}}
+@keyframes glow{from{box-shadow:0 0 20px #f4c96b55}to{box-shadow:0 0 70px #f4c96baa}}
+@keyframes blink{to{opacity:.35}}
+@keyframes hand{from{transform:rotate(-720deg)}}
+@keyframes hour{from{transform:rotate(-60deg)}}
+@keyframes open{10%,30%,50%{rotate:-12deg}20%,40%{rotate:12deg}75%{scale:1.6;opacity:1}100%{scale:3;opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}

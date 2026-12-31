@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>WYF Christmas &amp; New Year 2027</title>
+    <meta
+      name="claude:search"
+      content="A Christmas and New Year 2027 celebration from Winning Youth Fellowship. Enter your name, honour its founder and president, browse old memories and get a personal blessing with fireworks. Midnight blue, red and gold."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <canvas id="deco" aria-hidden="true"></canvas>
+    <canvas id="c" aria-hidden="true"></canvas>
+    <button
+      id="music"
+      aria-label="Aleel’s Memories Makers logo. Tap to turn music on or off"
+    >
+      <img
+        src="assets/images/logo/aleels-logo.png"
+        alt="Aleel’s Memories Makers"
+      />
+    </button>
+    <main>
+      <section id="s0">
+        <h2>New Year Greetings from WYF ❤️</h2>
+        <p>Before we begin, may we know your name?</p>
+        <input
+          id="name"
+          maxlength="40"
+          placeholder="Enter your name"
+          aria-label="Your name"
+        />
+        <p id="err" role="alert"></p>
+        <button id="enter">Open Your Christmas Gift 🎁</button>
+        <div style="height: 38vh"></div>
+      </section>
+      <section id="s1" hidden>
+        <p aria-hidden="true">🎄 ✨ 🎄</p>
+        <h2>A Special Moment with Brother Suresh Anna ❤️</h2>
+        <div class="lights"></div>
+        <div class="frame">
+          <img src="assets/images/suresh-anna.jpg" alt="Brother Suresh Anna" />
+        </div>
+        <p><strong>Brother Suresh Anna ❤️</strong></p>
+        <div class="msg">
+          <p>
+            A heartfelt thank you to Suresh Anna for joining our 31st Youth
+            Christmas Celebration!
+          </p>
+          <p>
+            After 7 long years, it was wonderful to have you with us for this
+            special occasion. Your presence brought us so much joy and
+            happiness. We are truly grateful that you took the time to celebrate
+            this memorable day with us.
+          </p>
+          <p>
+            Your visit made the celebration even more meaningful, reminding us
+            of the beautiful memories, friendships, and fellowship we share.
+          </p>
+          <p>
+            Thank you, Suresh Anna, for being part of this special celebration.
+            May God bless you abundantly with good health, happiness, and
+            countless blessings!
+          </p>
+        </div>
+        <button class="next">Continue to Special Thanks →</button>
+      </section>
+      <section id="s2" hidden>
+        <h2>Special Thanks to Naveen Annaya ❤️</h2>
+        <div class="lights"></div>
+        <div class="frame">
+          <img src="assets/images/naveen-annaya.jpg" alt="Naveen Annaya" />
+        </div>
+        <p><strong>President – Winning Youth Fellowship</strong></p>
+        <div class="msg">
+          <p>
+            After four wonderful years of leading Winning Youth Fellowship as
+            President, Naveen Annaya is stepping down from his role as he begins
+            a beautiful new chapter in life.
+          </p>
+          <p>
+            Your leadership, dedication, encouragement, and support have played
+            an important role in our fellowship. The memories we created and the
+            experiences we shared will always remain special to us.
+          </p>
+          <p>
+            Thank you, Naveen Annaya, for everything you have contributed to
+            WYF. As you begin this new journey of married life, we wish you
+            endless love, happiness, peace, and God’s abundant blessings.
+          </p>
+          <p>You will always remain a cherished part of our WYF family. ❤️</p>
+        </div>
+        <button class="next">Continue to Our Memories →</button>
+      </section>
+      <section id="s3" hidden>
+        <h2>Some Memories Never Fade… ❤️</h2>
+        <p>
+          Different moments, countless memories, one beautiful family. Every
+          smile, every gathering, every friendship and every moment made WYF
+          special.
+        </p>
+        <div class="lights"></div>
+        <p>Tap a photo to open it</p>
+        <div class="gallery" id="gallery"></div>
+        <div class="lights"></div>
+        <button class="next">Continue to New Year Wishes →</button>
+      </section>
+      <section id="s4" hidden>
+        <div class="clock" aria-hidden="true"><i></i><i></i></div>
+        <h1>
+          HAPPY NEW YEAR<br /><span style="font-size: 2em">2027!</span> 🎉❤️
+        </h1>
+        <h2 id="dear"></h2>
+        <p>
+          On this beautiful New Year, Winning Youth Fellowship wishes you a
+          blessed, joyful, and peaceful year ahead.
+        </p>
+        <p>
+          May God’s love guide your steps, His grace strengthen your journey,
+          and His blessings fill your life with countless reasons to smile.
+        </p>
+        <p>Thank you for being a part of our WYF family.</p>
+        <p>
+          May our fellowship continue to grow in love, faith, unity and
+          beautiful memories.
+        </p>
+        <p>
+          With love and prayers,<br /><strong
+            >WINNING YOUTH FELLOWSHIP (WYF) ❤️</strong
+          >
+        </p>
+        <h2>Once WYF, Always WYF! ❤️</h2>
+        <button id="replay">Replay Our Greeting ❤️</button>
+      </section>
+    </main>
+    <div id="gift" hidden aria-hidden="true"><span>🎁</span></div>
+    <dialog id="lb" aria-label="Photo viewer">
+      <button id="close" aria-label="Close">✕</button><img id="big" alt="" />
+      <div>
+        <button id="prev" aria-label="Previous photo">‹</button>
+        <span id="count"></span>
+        <button id="nxt" aria-label="Next photo">›</button>
+      </div>
+    </dialog>
+
+    <script src="js/memories.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/gallery.js"></script>
+  </body>
+</html>
